@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T22:09:11.900176+00:00",
+  "updated": "2026-12-11T23:00:33.144764+00:00",
   "sermons": [
     {
       "id": "Q3SO1B1LKNY",
@@ -831,13 +831,13 @@
     },
     {
       "id": "NYjSdvYftHY",
-      "title": "Live: Gospel Hour, ministry on Matthew 6:33-34 (Sunday 18th May 2025)",
+      "title": "Live: Matthew 6:33-34",
       "book": "Matthew",
-      "preacher": null,
-      "preached": null,
-      "meeting_type": null,
+      "preacher": "Andrew Saywell",
+      "preached": "2025-05-18",
+      "meeting_type": "Gospel",
       "series": null,
-      "description": "Warm, persuasive, expository Gospel ministry on Matthew 6:33-34 by Pastor Andrew Saywell",
+      "description": "Bible Passage: Matthew 6:33-34\nPreacher: Andrew Saywell.\nDate Preached: 18th May 2025\nMeeting Type: Gospel Service\n\nWarm, persuasive, expository Gospel ministry on Matthew 6:33-34 by Pastor Andrew Saywell",
       "uploaded": "2025-05-19T06:31:49Z",
       "source": "youtube"
     },
@@ -878,18 +878,6 @@
       "source": "youtube"
     },
     {
-      "id": "4r_qazPxX1c",
-      "title": "Live: Gospel Hour, Ministry on Matthew 6:26-30 (Sunday 4th May 2025)",
-      "book": "Matthew",
-      "preacher": "Andrew Saywell",
-      "preached": null,
-      "meeting_type": null,
-      "series": null,
-      "description": "Warm, persuasive, expository Gospel ministry on Matthew 6:26-30. Preached by Pastor Andrew Saywell.\n\nReadings: Matthew 6:25-34 and 1 Peter 1",
-      "uploaded": "2025-05-05T06:35:38Z",
-      "source": "youtube"
-    },
-    {
       "id": "1Wqbe_HPtPs",
       "title": "Student Forum 04052025",
       "book": null,
@@ -899,6 +887,18 @@
       "series": null,
       "description": "Why is life only found on Planet Earth?\nA presentation given for the Truth in Science After 8 Student Forum",
       "uploaded": "2025-05-05T00:09:14Z",
+      "source": "youtube"
+    },
+    {
+      "id": "4r_qazPxX1c",
+      "title": "Live: Matthew 6:26-30",
+      "book": "Matthew",
+      "preacher": "Andrew Saywell",
+      "preached": "2025-05-04",
+      "meeting_type": "Gospel",
+      "series": null,
+      "description": "Bible Passage: Matthew 6:26-30\nPreacher: Andrew Saywell.\nDate Preached: 4th May 2025\nMeeting Type: Gospel Service\n\nWarm, persuasive, expository Gospel ministry on Matthew 6:26-30. Preached by Pastor Andrew Saywell.\n\nReadings: Matthew 6:25-34 and 1 Peter 1",
+      "uploaded": "2025-05-05T06:35:38Z",
       "source": "youtube"
     },
     {
@@ -914,18 +914,6 @@
       "source": "youtube"
     },
     {
-      "id": "rBQoR-YKIo0",
-      "title": "Live: Gospel Hour, Ministry on Matthew 6:25 (Sunday 27th April 2025)",
-      "book": "Matthew",
-      "preacher": "Andrew Saywell",
-      "preached": null,
-      "meeting_type": null,
-      "series": null,
-      "description": "Warm, persuasive, expository Gospel ministry on Matthew 6:25. Preached by Pastor Andrew Saywell.\n\nReadings: Matthew 6:19-33 and John 10:1-21",
-      "uploaded": "2025-04-28T06:40:59Z",
-      "source": "youtube"
-    },
-    {
       "id": "LrOSNiy7f-8",
       "title": "Live: Pastoral Ministry on John 3:14-15 (Sunday 27th April 2025)",
       "book": "John",
@@ -935,6 +923,18 @@
       "series": null,
       "description": "Expository Pastoral ministry on John 3:14-15. Preached by Pastor Andrew Saywell.",
       "uploaded": "2025-04-28T00:23:20Z",
+      "source": "youtube"
+    },
+    {
+      "id": "rBQoR-YKIo0",
+      "title": "Live: Matthew 6:25",
+      "book": "Matthew",
+      "preacher": "Andrew Saywell",
+      "preached": "2025-04-27",
+      "meeting_type": "Gospel",
+      "series": null,
+      "description": "Bible Passage: Matthew 6:25\nPreacher: Andrew Saywell.\nDate Preached: 27th April 2025\nMeeting Type: Gospel Service\n\nWarm, persuasive, expository Gospel ministry on Matthew 6:25. Preached by Pastor Andrew Saywell.\n\nReadings: Matthew 6:19-33 and John 10:1-21",
+      "uploaded": "2025-04-28T06:40:59Z",
       "source": "youtube"
     },
     {
@@ -962,18 +962,6 @@
       "source": "youtube"
     },
     {
-      "id": "hMRr9ZemrnY",
-      "title": "Live: Gospel Hour, ministry on Matthew 6:22-23 (Sunday 13th April 2025)",
-      "book": "Matthew",
-      "preacher": "Andrew Saywell",
-      "preached": null,
-      "meeting_type": null,
-      "series": null,
-      "description": "Warm, persuasive, expository Gospel ministry on Matthew 6:22-23. Preached by Pastor Andrew Saywell.\n\nReadings: Psalm 119:105-112 and Matthew 25:1-13",
-      "uploaded": "2025-04-14T06:24:17Z",
-      "source": "youtube"
-    },
-    {
       "id": "9YGd_-zXoS8",
       "title": "Live: Pastoral Ministry on John 14:6 (Sunday 13th April 2025)",
       "book": "John",
@@ -986,15 +974,15 @@
       "source": "youtube"
     },
     {
-      "id": "QUpJ56AjIbg",
-      "title": "Live: Gospel Hour, Ministry on Matthew 6:19-21 (Sunday 6th April 2025)",
+      "id": "hMRr9ZemrnY",
+      "title": "Live: Matthew 6:22-23",
       "book": "Matthew",
       "preacher": "Andrew Saywell",
-      "preached": null,
-      "meeting_type": null,
+      "preached": "2025-04-13",
+      "meeting_type": "Gospel",
       "series": null,
-      "description": "Warm, persuasive, expository, Gospel ministry on Matthew 6:19-21. Preached by Pastor Andrew Saywell.\n\nReadings: Job 19:21-27, Matthew 16:19-34",
-      "uploaded": "2025-04-07T06:36:51Z",
+      "description": "Bible Passage: Matthew 6:22-23\nPreacher: Andrew Saywell.\nDate Preached: 13th April 2025\nMeeting Type: Gospel Service\n\nWarm, persuasive, expository Gospel ministry on Matthew 6:22-23. Preached by Pastor Andrew Saywell.\n\nReadings: Psalm 119:105-112 and Matthew 25:1-13",
+      "uploaded": "2025-04-14T06:24:17Z",
       "source": "youtube"
     },
     {
@@ -1007,6 +995,18 @@
       "series": null,
       "description": "Expository Pastoral ministry on Matthew 16:15-18. Preached by Pastor Andrew Saywell.\n\nReadings: Matthew 16, Acts 8",
       "uploaded": "2025-04-06T23:39:39Z",
+      "source": "youtube"
+    },
+    {
+      "id": "QUpJ56AjIbg",
+      "title": "Live: Matthew 6:19-21",
+      "book": "Matthew",
+      "preacher": "Andrew Saywell",
+      "preached": "2025-04-06",
+      "meeting_type": "Gospel",
+      "series": null,
+      "description": "Bible Passage: Matthew 6:19-22\nPreacher: Andrew Saywell.\nDate Preached: 6th April 2025\nMeeting Type: Gospel Service\n\nWarm, persuasive, expository, Gospel ministry on Matthew 6:19-21. Preached by Pastor Andrew Saywell.\n\nReadings: Job 19:21-27, Matthew 16:19-34",
+      "uploaded": "2025-04-07T06:36:51Z",
       "source": "youtube"
     },
     {
