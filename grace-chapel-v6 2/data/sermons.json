@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:37:15.163850+00:00",
+  "updated": "2026-12-18T12:13:11.918653+00:00",
   "sermons": [
     {
       "id": "lGfEMDIU4kY",
@@ -962,18 +962,6 @@
       "source": "youtube"
     },
     {
-      "id": "_qT7Wm-vKsQ",
-      "title": "Live: Gospel Hour, Ministry on Matthew 6:24 (Sunday 20th April 2025)",
-      "book": "Matthew",
-      "preacher": "Andrew Saywell",
-      "preached": null,
-      "meeting_type": null,
-      "series": null,
-      "description": "Warm, persuasive, expository Gospel ministry on Matthew 6:24. Preached by Pastor Andrew Saywell.\n\nReadings: Matthew 19 and Luke 19",
-      "uploaded": "2025-04-21T06:34:42Z",
-      "source": "youtube"
-    },
-    {
       "id": "E9US7ALay-U",
       "title": "Live: Pastoral Ministry on John 2:19-22 (Sunday 20th April 2025)",
       "book": "John",
@@ -983,6 +971,18 @@
       "series": null,
       "description": "Expository Pastoral ministry on John 2:19-22. Preached by Pastor Andrew Saywell.\n\nReadings: Psalm 119:105-112 and Matthew 25:1-13",
       "uploaded": "2025-04-20T23:36:07Z",
+      "source": "youtube"
+    },
+    {
+      "id": "_qT7Wm-vKsQ",
+      "title": "Live: Matthew 6:24",
+      "book": "Matthew",
+      "preacher": "Andrew Saywell",
+      "preached": "2025-04-20",
+      "meeting_type": "Gospel",
+      "series": null,
+      "description": "Bible Passage: Matthew 6:24\nPreacher: Andrew Saywell.\nDate Preached: 20th April 2025\nMeeting Type: Gospel Service\n\nWarm, persuasive, expository Gospel ministry on Matthew 6:24. Preached by Pastor Andrew Saywell.\n\nReadings: Matthew 19 and Luke 19",
+      "uploaded": "2025-04-21T06:34:42Z",
       "source": "youtube"
     },
     {
@@ -1034,18 +1034,6 @@
       "source": "youtube"
     },
     {
-      "id": "yYnXLvT89gk",
-      "title": "Live: Gospel Hour, Ministry on Matthew 6:16-18 (Sunday 30th March 2025)",
-      "book": "Matthew",
-      "preacher": "Andrew Saywell",
-      "preached": null,
-      "meeting_type": null,
-      "series": null,
-      "description": "Warm, persuasive, expository Gospel ministry on Matthew 6:16-18. Preached by Pastor Andrew Saywell.\n\nReadings: Psalm 51, 1 Peter 5:1-11",
-      "uploaded": "2025-03-31T06:29:41Z",
-      "source": "youtube"
-    },
-    {
       "id": "PqENtQ03XgI",
       "title": "Live: Pastoral Ministry on Luke 15:14-24 (Sunday 30th March 2025)",
       "book": "Luke",
@@ -1058,15 +1046,15 @@
       "source": "youtube"
     },
     {
-      "id": "C5Ah1K_9XHk",
-      "title": "Live: Gospel Hour, ministry on Matthew 6:14-15 (Sunday 23rd March 2025)",
+      "id": "yYnXLvT89gk",
+      "title": "Live: Matthew 6:16-18",
       "book": "Matthew",
       "preacher": "Andrew Saywell",
-      "preached": null,
-      "meeting_type": null,
+      "preached": "2025-03-30",
+      "meeting_type": "Gospel",
       "series": null,
-      "description": "Warm, persuasive, expository Gospel ministry on Matthew 6:14-15. Preached by Pastor Andrew Saywell.\n\nReadings: Luke 15:11-24 and Acts 16:1-15",
-      "uploaded": "2025-03-24T07:29:40Z",
+      "description": "Bible Passage: Matthew 6:16-18\nPreacher: Andrew Saywell.\nDate Preached: 30th March 2025\nMeeting Type: Gospel Service\n\nWarm, persuasive, expository Gospel ministry on Matthew 6:16-18. Preached by Pastor Andrew Saywell.\n\nReadings: Psalm 51, 1 Peter 5:1-11",
+      "uploaded": "2025-03-31T06:29:41Z",
       "source": "youtube"
     },
     {
@@ -1079,6 +1067,18 @@
       "series": null,
       "description": "Expository Pastoral ministry on Luke 15:13-16. Preached by Pastor Andrew Saywell.\n\nReadings: Jonah 1 and Luke 15:11-24",
       "uploaded": "2025-03-24T00:30:18Z",
+      "source": "youtube"
+    },
+    {
+      "id": "C5Ah1K_9XHk",
+      "title": "Live: Matthew 6:14-15",
+      "book": "Matthew",
+      "preacher": "Andrew Saywell",
+      "preached": "2025-03-23",
+      "meeting_type": "Gospel",
+      "series": null,
+      "description": "Bible Passage: Matthew 6:14-15\nPreacher: Andrew Saywell.\nDate Preached: 23rd March 2025\nMeeting Type: Gospel Service\n\nWarm, persuasive, expository Gospel ministry on Matthew 6:14-15. Preached by Pastor Andrew Saywell.\n\nReadings: Luke 15:11-24 and Acts 16:1-15",
+      "uploaded": "2025-03-24T07:29:40Z",
       "source": "youtube"
     },
     {
